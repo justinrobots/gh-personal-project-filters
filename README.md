@@ -1,4 +1,4 @@
-# GitHub Project Personal Filters
+# GitHub Personal Project Filters
 
 A Chrome extension that allows you to save and switch between custom GitHub project views with personal filters.
 
@@ -44,7 +44,7 @@ A Chrome extension that allows you to save and switch between custom GitHub proj
 ## File Structure
 
 ```
-gh-project-personal-filters/
+gh-personal-project-filters/
 ├── manifest.json      # Extension configuration
 ├── content.js         # Main functionality injected into GitHub pages
 ├── styles.css         # Styling for injected elements
