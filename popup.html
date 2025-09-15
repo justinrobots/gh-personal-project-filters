@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 16px;
+      width: 300px;
+      background: #ffffff;
+    }
+
+    h3 {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: #24292f;
+    }
+
+    .saved-view {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid #d1d9e0;
+    }
+
+    .saved-view:last-child {
+      border-bottom: none;
+    }
+
+    .view-name {
+      font-size: 14px;
+      color: #24292f;
+      flex-grow: 1;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .view-name:hover {
+      color: #0969da;
+    }
+
+    .delete-btn {
+      background: none;
+      border: none;
+      color: #656d76;
+      cursor: pointer;
+      font-size: 12px;
+      padding: 2px 4px;
+    }
+
+    .delete-btn:hover {
+      color: #d1242f;
+    }
+
+    .empty-state {
+      text-align: center;
+      color: #656d76;
+      font-size: 14px;
+      padding: 20px 0;
+    }
+
+    .instructions {
+      font-size: 12px;
+      color: #656d76;
+      margin-top: 12px;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <h3>GitHub Project Filters</h3>
+  <div id="saved-views"></div>
+  <div class="instructions">
+    Navigate to a GitHub project page and use the dropdown and "Save View" button to manage your custom filters.
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

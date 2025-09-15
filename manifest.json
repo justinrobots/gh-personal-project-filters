@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Project Personal Filters",
+  "version": "1.0",
+  "description": "Save and switch between custom GitHub project views with personal filters",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://github.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/projects/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GitHub Project Filters"
+  }
+}
